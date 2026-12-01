@@ -1,0 +1,23 @@
+# Du lieu PlantVillage
+data/
+
+# Mo hinh AI da huan luyen
+checkpoints/
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# File tam va file nen
+*.zip
+
+# Bao mat
+.env
+.streamlit/secrets.toml
+
+# Thu muc moi truong
+.agents/
